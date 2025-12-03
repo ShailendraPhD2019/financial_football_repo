@@ -35,7 +35,7 @@ const io = new SocketIOServer(server, {
 
 registerSocketHandlers(io)
 
-const PORT = Number(process.env.PORT || 4000)
+const PORT = Number(process.env.PORT || 5000)
 
 const start = async () => {
   try {
